@@ -23,6 +23,10 @@ make
 - Type a task into the text field and click **Add** (or press Enter).
 - The task appears in the list below; the status line shows the pending count.
 - Double-click a task in the list to remove it.
+- **Tasks are saved automatically** to
+  `~/config/settings/Haiku-ToDo/tasks.txt` every time you add/remove a task
+  and when you quit, and reloaded the next time the app starts — close and
+  reopen it to see your list is still there.
 
 ## How to get this onto your Haiku VM
 
